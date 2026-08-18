@@ -1,0 +1,11 @@
+pandas
+scikit-learn
+scipy
+mlflow
+pytest
+prefect
+awscli
+fastapi
+uvicorn
+pydantic
+httpx
